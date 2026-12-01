@@ -11,6 +11,10 @@
 # To turn them back on, set this to true, set the members collection output to true
 # and restore the Members nav item below.
 show_members: false
+# Stories: false hides the Stories page, every post, the category page and the home page list.
+# To turn them back on, set this to true, remove `published: false` from the posts defaults,
+# remove `published: false` from blog/index.html and categories.md, and restore the Stories nav item.
+show_stories: false
 
 # 9. Site navigation
 
@@ -76,6 +80,7 @@ defaults:
       type: "posts"
     values:
       layout: post # Set the default layout for posts
+      published: false # Stories are hidden for now; remove this line (and set show_stories: true) to bring them back
   -
     scope:
       path: ""
@@ -129,8 +134,9 @@ navigation_header:
 # Members nav item is hidden while show_members is false; restore it here when turning profiles back on
 # - title: Members
 #   url: /members/
-- title: Stories
-  url: /blog/
+# Stories is hidden while show_stories is false; restore it here when turning stories back on
+# - title: Stories
+#   url: /blog/
 # Events is hidden (most section events are private); restore with events.md
 # - title: Events
 #   url: /events/
