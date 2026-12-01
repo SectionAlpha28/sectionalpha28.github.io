@@ -17,6 +17,9 @@ excerpt: "About Section A of the HBS MBA Class of 2028."
   <div><span class="stats__value">—</span><span class="stats__label">Industries</span></div>
 </div>
 
+{% comment %}
+Hidden for now at AC's request (2026-12-01): story, traditions and motto. Remove this comment wrapper to show them again.
+
 <p class="eyebrow">Our story</p>
 
 ## How it started
@@ -34,3 +37,4 @@ _Placeholder: the story of the section's first weeks. The first cold call, the f
 <p class="eyebrow">Motto</p>
 
 > _Placeholder: the section's motto or rallying cry._
+{% endcomment %}

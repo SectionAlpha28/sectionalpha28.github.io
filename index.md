@@ -24,6 +24,7 @@ Each seat in the room comes with a different story. Get to know the classmates b
 {% include button.html text="Meet everyone" link=members_url %}
 {% endif %}
 
+{% if site.show_stories %}
 <p class="eyebrow">Life in Section A</p>
 
 ## Latest stories
@@ -33,6 +34,7 @@ Each seat in the room comes with a different story. Get to know the classmates b
   <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a><span>{{ post.date | date: "%B %-d, %Y" }}</span></li>
 {% endfor %}
 </ul>
+{% endif %}
 
 <p class="eyebrow">What we're about</p>
 
